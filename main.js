@@ -62,7 +62,11 @@ const myRandomObject = {
   string: 'I do declare',
   boolean: false,
   number:3,
-  arrayOfNums: [1,2,3,4,5]
+  arrayOfNums: [1,2,3,4,5],
+  // stretch goal: keys that can't be variable names need quotes
+  'has spaces': true,
+  'dash-separated': 'yes',
+  '1stPlace': 'gold'
 };
 
 // As a stretch goal, go back pre-populate the object with at least one property using a key name that CAN'T be a variable name. That would be anything with a space in it, or a dash, or starting with a number.
