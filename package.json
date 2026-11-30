@@ -1,0 +1,15 @@
+{
+  "name": "wait-i-object",
+  "version": "1.0.0",
+  "description": "Code Immersives JavaScript exercise: creating objects and setting properties",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "jest --watchAll",
+    "test:ci": "jest --ci"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}
