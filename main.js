@@ -10,7 +10,7 @@ const myCodeImmersivesObj = {
 myCodeImmersivesObj.wait = 'I object'
 
 // Add the new property `isAnExcellentObject` and set it to `true`.
-myCodeImmersivesObj.isAnExcellentObject = 'true'
+myCodeImmersivesObj.isAnExcellentObject = true
 
 // Add the property `term` and set it to 1.
 myCodeImmersivesObj.term = 1
